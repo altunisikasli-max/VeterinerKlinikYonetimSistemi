@@ -424,3 +424,10 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+# SQLite veritabanı
+*.db
+*.db-shm
+*.db-wal
+
+# Yerel yapılandırma ve gizli bilgiler
+appsettings.Development.json
